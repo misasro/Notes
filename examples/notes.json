@@ -1,0 +1,280 @@
+{
+    "notes": [
+        {
+            "note": {
+                "activity log": [
+                    {
+                        "date of change": "2023-06-12 04:00:39\u0000",
+                        "note": "Title: nakup\nDate of creation: 2023-06-12 03:57:15\u0000\nTags: slevy, lidl\nItems:\nbanany 20,-\nmeloun 50,-\nchleba 35,-\nkureci maso 90,-\nsyr 22,-\nTotal price: 217,-\n"
+                    }
+                ],
+                "date of creation": "2023-06-12 03:57:15\u0000",
+                "items": [
+                    {
+                        "item": "banany"
+                    },
+                    {
+                        "item": "meloun"
+                    },
+                    {
+                        "item": "chleba"
+                    },
+                    {
+                        "item": "kureci maso"
+                    },
+                    {
+                        "item": "syr"
+                    }
+                ],
+                "path": "/home",
+                "prices": [
+                    {
+                        "price": 20
+                    },
+                    {
+                        "price": 50
+                    },
+                    {
+                        "price": 35
+                    },
+                    {
+                        "price": 90
+                    },
+                    {
+                        "price": 22
+                    }
+                ],
+                "tags": [
+                    {
+                        "tag": "slevy"
+                    },
+                    {
+                        "tag": "lidl"
+                    }
+                ],
+                "title": "nakup",
+                "total price": 217,
+                "type": "Shopping list"
+            }
+        },
+        {
+            "note": {
+                "activity log": [
+                    {
+                        "date of change": "2023-06-12 04:04:25\u0000",
+                        "note": "Title: uklid\nDate of creation: 2023-06-12 04:02:11\u0000\nTags: cistota, poradek\nTasks:\n [ ] umyt okna\n [ ] utrit prach\n [ ] vyprat\n [ ] vyluxovat\n [ ] uvarit obed\nTotal: 0/5\n"
+                    }
+                ],
+                "completed": [
+                    {
+                        "done": false
+                    },
+                    {
+                        "done": false
+                    },
+                    {
+                        "done": false
+                    },
+                    {
+                        "done": false
+                    },
+                    {
+                        "done": false
+                    }
+                ],
+                "completed tasks": 0,
+                "date of creation": "2023-06-12 04:02:11\u0000",
+                "items": [
+                    {
+                        "item": "umyt okna"
+                    },
+                    {
+                        "item": "utrit prach"
+                    },
+                    {
+                        "item": "vyprat"
+                    },
+                    {
+                        "item": "vyluxovat"
+                    },
+                    {
+                        "item": "uvarit obed"
+                    }
+                ],
+                "path": "/home",
+                "tags": [
+                    {
+                        "tag": "cistota"
+                    },
+                    {
+                        "tag": "poradek"
+                    }
+                ],
+                "title": "uklid",
+                "total tasks": 5,
+                "type": "To-do list"
+            }
+        },
+        {
+            "note": {
+                "activity log": [
+                    {
+                        "date of change": "2023-06-12 04:10:11\u0000",
+                        "note": "Title: poznamka\nDate of creation: 2023-06-12 04:07:14\u0000\nTags: skola, pa2, progtest\nText: toto je maly krok pro progtest, velky krok pro me. nemam cas, delam progtest.\n"
+                    }
+                ],
+                "date of creation": "2023-06-12 04:07:14\u0000",
+                "path": "/home",
+                "tags": [
+                    {
+                        "tag": "skola"
+                    },
+                    {
+                        "tag": "pa2"
+                    },
+                    {
+                        "tag": "progtest"
+                    }
+                ],
+                "text": "toto je maly krok pro progtest, velky krok pro me. nemam cas, delam progtest.",
+                "title": "poznamka",
+                "type": "Text note"
+            }
+        },
+        {
+            "note": {
+                "activity log": [
+                    {
+                        "date of change": "2023-06-12 04:18:47\u0000",
+                        "note": "Title: leto\nDate of creation: 2023-06-12 04:17:41\u0000\nTags: prazdniny, leto, volno\nText: v lete bych chtela jet k mori, ale take na hory a hlavne jet k babicce a dedovi\n"
+                    }
+                ],
+                "date of creation": "2023-06-12 04:17:41\u0000",
+                "path": "/home/freetime",
+                "tags": [
+                    {
+                        "tag": "prazdniny"
+                    },
+                    {
+                        "tag": "leto"
+                    },
+                    {
+                        "tag": "volno"
+                    }
+                ],
+                "text": "v lete bych chtela jet k mori, ale take na hory a hlavne jet k babicce a dedovi",
+                "title": "leto",
+                "type": "Text note"
+            }
+        },
+        {
+            "note": {
+                "activity log": [
+                    {
+                        "date of change": "2023-06-12 04:20:11\u0000",
+                        "note": "Title: obleceni\nDate of creation: 2023-06-12 04:18:58\u0000\nTags: styl, moda, zabava\nItems:\ndziny 500,-\ntricko 150,-\ntenisky 1000,-\nmikina 600,-\nTotal price: 2250,-\n"
+                    }
+                ],
+                "date of creation": "2023-06-12 04:18:58\u0000",
+                "items": [
+                    {
+                        "item": "dziny"
+                    },
+                    {
+                        "item": "tricko"
+                    },
+                    {
+                        "item": "tenisky"
+                    },
+                    {
+                        "item": "mikina"
+                    }
+                ],
+                "path": "/home/freetime",
+                "prices": [
+                    {
+                        "price": 500
+                    },
+                    {
+                        "price": 150
+                    },
+                    {
+                        "price": 1000
+                    },
+                    {
+                        "price": 600
+                    }
+                ],
+                "tags": [
+                    {
+                        "tag": "styl"
+                    },
+                    {
+                        "tag": "moda"
+                    },
+                    {
+                        "tag": "zabava"
+                    }
+                ],
+                "title": "obleceni",
+                "total price": 2250,
+                "type": "Shopping list"
+            }
+        },
+        {
+            "note": {
+                "activity log": [
+                    {
+                        "date of change": "2023-06-12 04:16:46\u0000",
+                        "note": "Title: ukoly\nDate of creation: 2023-06-12 04:14:48\u0000\nTags: skola, abc, prvnacek\nTasks:\n [ ] precist citanku\n [ ] spocitat priklad do matiky\n [ ] nakreslit obrazek\n [ ] psat do pisanky\nTotal: 0/4\n"
+                    }
+                ],
+                "completed": [
+                    {
+                        "done": false
+                    },
+                    {
+                        "done": false
+                    },
+                    {
+                        "done": false
+                    },
+                    {
+                        "done": false
+                    }
+                ],
+                "completed tasks": 0,
+                "date of creation": "2023-06-12 04:14:48\u0000",
+                "items": [
+                    {
+                        "item": "precist citanku"
+                    },
+                    {
+                        "item": "spocitat priklad do matiky"
+                    },
+                    {
+                        "item": "nakreslit obrazek"
+                    },
+                    {
+                        "item": "psat do pisanky"
+                    }
+                ],
+                "path": "/home/school",
+                "tags": [
+                    {
+                        "tag": "skola"
+                    },
+                    {
+                        "tag": "abc"
+                    },
+                    {
+                        "tag": "prvnacek"
+                    }
+                ],
+                "title": "ukoly",
+                "total tasks": 4,
+                "type": "To-do list"
+            }
+        }
+    ]
+}
